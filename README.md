@@ -1,4 +1,3 @@
-```md
 # CloudPhone
 
 CloudPhone is a next-generation cloud mobile device platform that enables users to access, manage, and operate virtual Android devices directly from a web browser or desktop client without requiring physical hardware.
@@ -331,50 +330,50 @@ Includes:
 
 ## Frontend
 
-| Technology | Purpose |
-|------------|----------|
-| React | User Interface |
-| TypeScript | Type-safe development |
-| Vite | Frontend build tool |
+| Technology     | Purpose                 |
+| -------------- | ----------------------- |
+| React          | User Interface          |
+| TypeScript     | Type-safe development   |
+| Vite           | Frontend build tool     |
 | Ant Design Pro | Enterprise UI framework |
-| ECharts | Data visualization |
+| ECharts        | Data visualization      |
 
 ---
 
 ## Backend
 
-| Technology | Purpose |
-|------------|----------|
-| Go 1.25+ | Core backend language |
-| Gin | Web framework |
-| GORM | ORM framework |
-| MySQL 8.0+ | Primary database |
+| Technology | Purpose                   |
+| ---------- | ------------------------- |
+| Go 1.25+   | Core backend language     |
+| Gin        | Web framework             |
+| GORM       | ORM framework             |
+| MySQL 8.0+ | Primary database          |
 | Redis 7.0+ | Cache and session storage |
-| NATS | Message communication |
-| MinIO | Object storage |
+| NATS       | Message communication     |
+| MinIO      | Object storage            |
 
 ---
 
 ## Streaming & Virtualization
 
-| Technology | Purpose |
-|------------|----------|
-| WebRTC | Real-time streaming |
-| Pion WebRTC | Go-based WebRTC implementation |
-| Android Virtualization | Cloud phone runtime |
-| Hardware Acceleration | Video encoding and rendering |
+| Technology             | Purpose                        |
+| ---------------------- | ------------------------------ |
+| WebRTC                 | Real-time streaming            |
+| Pion WebRTC            | Go-based WebRTC implementation |
+| Android Virtualization | Cloud phone runtime            |
+| Hardware Acceleration  | Video encoding and rendering   |
 
 ---
 
 ## Infrastructure
 
-| Technology | Purpose |
-|------------|----------|
-| Docker | Container deployment |
-| Linux | Server environment |
-| Nginx | Reverse proxy |
-| Prometheus | Monitoring |
-| Grafana | Visualization and alerting |
+| Technology | Purpose                    |
+| ---------- | -------------------------- |
+| Docker     | Container deployment       |
+| Linux      | Server environment         |
+| Nginx      | Reverse proxy              |
+| Prometheus | Monitoring                 |
+| Grafana    | Visualization and alerting |
 
 ---
 
@@ -514,4 +513,3 @@ Renewal or Resource Expansion
 CloudPhone aims to become a unified cloud mobile infrastructure platform, enabling businesses and developers to deploy, manage, and scale Android environments with the same flexibility and efficiency as modern cloud computing resources.
 
 By combining virtualization, automation, and cloud-native technologies, CloudPhone transforms smartphones into scalable digital resources accessible from anywhere in the world.
-```
